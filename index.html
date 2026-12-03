@@ -92,6 +92,7 @@
       border-top: 1px solid var(--line);
       min-height: 180px;
     }
+    .description { margin: 10px 0 0; color: #51625b; max-width: 65ch; font-size: 16px; line-height: 1.65; }
     .resource-links { display: flex; flex-wrap: wrap; gap: 6px 24px; margin-top: 12px; }
     .resource-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; }
     .poster-list { display: grid; gap: 48px; }
@@ -140,6 +141,7 @@
         <ul class="work-list">
           <li id="erg">
             <h3>ERGAnalyzerGUI</h3>
+            <p class="description">Python notebooks for measuring a- and b-waves and exporting annotated plots and summary tables. A small protest against measuring every trace by hand.</p>
             <div class="resource-links">
               <a href="https://github.com/IzzyLu/izzylu.github.io/blob/main/ERG%20photopic.ipynb">Photopic notebook</a>
               <a href="https://github.com/IzzyLu/izzylu.github.io/blob/main/ERG%20scotopic.ipynb">Scotopic notebook</a>
@@ -151,14 +153,20 @@
       <section id="posters" aria-labelledby="posters-title">
         <h2 id="posters-title">Posters</h2>
         <div class="poster-list">
-          <a class="poster-link" href="Strong%20Cortex-Specific%20Promoters%20for%20AAV%20Gene%20Therapy%20in%20Alzheimer%27s%20Disease.jpg" aria-label="View the full-size poster: Strong Cortex-Specific Promoters for AAV Gene Therapy in Alzheimer's Disease">
-            <img src="Strong%20Cortex-Specific%20Promoters%20for%20AAV%20Gene%20Therapy%20in%20Alzheimer%27s%20Disease.jpg" alt="Strong Cortex-Specific Promoters for AAV Gene Therapy in Alzheimer's Disease" loading="lazy" decoding="async">
-            <span>Strong Cortex-Specific Promoters for AAV Gene Therapy in Alzheimer's Disease</span>
-          </a>
-          <a class="poster-link" href="Retinal%20Consequences%20of%20Loss%20of%20Mitochondrial%20CI%20Function%20in%20the%20Murine%20RPE.jpg" aria-label="View the full-size poster: Retinal Consequences of Loss of Mitochondrial CI Function in the Murine RPE">
-            <img src="Retinal%20Consequences%20of%20Loss%20of%20Mitochondrial%20CI%20Function%20in%20the%20Murine%20RPE.jpg" alt="Retinal Consequences of Loss of Mitochondrial CI Function in the Murine RPE" loading="lazy" decoding="async">
-            <span>Retinal Consequences of Loss of Mitochondrial CI Function in the Murine RPE</span>
-          </a>
+          <div class="poster-entry">
+            <a class="poster-link" href="Strong%20Cortex-Specific%20Promoters%20for%20AAV%20Gene%20Therapy%20in%20Alzheimer%27s%20Disease.jpg" aria-label="View the full-size poster: Strong Cortex-Specific Promoters for AAV Gene Therapy in Alzheimer's Disease">
+              <img src="Strong%20Cortex-Specific%20Promoters%20for%20AAV%20Gene%20Therapy%20in%20Alzheimer%27s%20Disease.jpg" alt="Strong Cortex-Specific Promoters for AAV Gene Therapy in Alzheimer's Disease" loading="lazy" decoding="async">
+              <span>Strong Cortex-Specific Promoters for AAV Gene Therapy in Alzheimer's Disease</span>
+            </a>
+            <p class="description">Designing and testing cortex-specific promoters for AAV gene delivery, with the goal of concentrating expression in the cortex and reducing it elsewhere.</p>
+          </div>
+          <div class="poster-entry">
+            <a class="poster-link" href="Retinal%20Consequences%20of%20Loss%20of%20Mitochondrial%20CI%20Function%20in%20the%20Murine%20RPE.jpg" aria-label="View the full-size poster: Retinal Consequences of Loss of Mitochondrial CI Function in the Murine RPE">
+              <img src="Retinal%20Consequences%20of%20Loss%20of%20Mitochondrial%20CI%20Function%20in%20the%20Murine%20RPE.jpg" alt="Retinal Consequences of Loss of Mitochondrial CI Function in the Murine RPE" loading="lazy" decoding="async">
+              <span>Retinal Consequences of Loss of Mitochondrial CI Function in the Murine RPE</span>
+            </a>
+            <p class="description">Investigating how loss of mitochondrial complex I in the retinal pigment epithelium affects retinal structure and function, alongside changes in cellular stress responses.</p>
+          </div>
         </div>
       </section>
     </main>
